@@ -28,8 +28,9 @@ INTERFACE="**_ens18_**"
 
 Edit the default filter that exclude Logstash (5044), Elastic (8220, 9200), remote SSH management (12222) and DNS (UDP/53)<br>
 Change the host IP address (192.168.25.105) with your sensor IP. You can modify the filter to meet your needs.<br>
-
-$ sudo vi /etc/init.d/log_packets.sh<br>
+```
+sudo vi /etc/init.d/log_packets.sh
+```
 Search for INTERFACE and replace **ens18** with the current interface<br>
 
 Update the filter to match your sensor IP<br>
@@ -37,7 +38,9 @@ _**FILTER='src host 192.168.25.105 or dst host 192.168.25.105 and not \(port 920
 -- Then save the changes
 
 ### Lets start packet capture
-$ sudo /etc/init.d/log_packets.sh start<br>
+```
+sudo /etc/init.d/log_packets.sh start
+```
 The pcap are saved in this location: /srv/NSM/dailylogs/<br>
 By date like this: 2024-02-13<br>
 It is currently setup for a file per day. Depending of the packet capture, the file could be significantly large.<br>
@@ -50,10 +53,14 @@ The packet capture will start when the sensor is started, it is setup to start o
 ## Nightly Root Cronjob
 
 This nightly cronjob is installed by default to the root account. It is used to restart packet capture every night at midnight.<br>
-
-The log_packet.sh must be enabled to copy packets with daemonlogger<br>
-0 0 * * * /etc/rc3.d/S01log_packets restart > /dev/null 2>1&<br>
-
+```
+crontab -e
+```
+Add this to the crontab<br>
+```
+The log_packet.sh must be enabled to copy packets with daemonlogger
+0 0 * * * /etc/rc3.d/S01log_packets restart > /dev/null 2>1&
+```
 This complete packet capture setup with daemonlogger.
 
 [1] https://www.talosintelligence.com/daemon<br>
