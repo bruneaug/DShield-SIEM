@@ -12,7 +12,10 @@ Install the tarball as follow:<br>
 cd ~/DShield-Sensor/sensor_scripts
 sudo tar zxvf packet_capture.tgz -C /
 ````
-
+Install daemonlogger for packet capture<br>
+```
+sudo apt install daemonlogger
+```
 ## Edit the log_packets.sh Script
 The log_packets.sh script need to be edit and update the DShield sensor interface before it can capture.<br>
 $ ifconfig (get the sensor interface, eth0, ens18, etc)<br>
