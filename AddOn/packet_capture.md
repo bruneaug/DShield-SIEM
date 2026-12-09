@@ -54,9 +54,9 @@ The packet capture will start when the sensor is started, it is setup to start o
 
 This nightly cronjob is installed by default to the root account. It is used to restart packet capture every night at midnight.<br>
 ```
-crontab -e
+sudo crontab -e
 ```
-Add this to the crontab<br>
+Add this to the crontab if not already added by the script (should already be there in root account)<br>
 ```
 The log_packet.sh must be enabled to copy packets with daemonlogger
 0 0 * * * /etc/rc3.d/S01log_packets restart > /dev/null 2>1&
