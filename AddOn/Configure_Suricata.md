@@ -84,6 +84,7 @@ sudo suricata-update
 sudo systemctl restart suricata
 ```
 ### Confirm the SID has been Removed from the Ruleset
+Master ruleset:  /var/lib/suricata/rules/suricata.rules<br>
 ```
 sudo grep "sid:2200121 /var/lib/suricata/rules/suricata.rules
 ```
