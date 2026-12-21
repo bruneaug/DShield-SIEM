@@ -32,7 +32,7 @@ This docker is custom built to be used with the [DShield Honeypot](https://isc.s
 - After Ubuntu is rebooted, setup the docker partition<br>
 - Adding a 300 GB partition to a [VM](https://github.com/bruneaug/DShield-SIEM/blob/main/AddOn/Build_a_Docker_Partition.md)
 ## Elastic Installed Packages
-### ELK Current Version: 8.19.15 (Updated 30 April 2026)
+### ELK Current Version: 8.19.26 (Updated 23 November 2026)
 - Kibana
 - Elasticsearch
 - Logstash
@@ -417,14 +417,14 @@ After the installation, we place a **hold** on filebeat so you can update the se
 version should always match the Elasticsearc/Kibana docker version.<br>
 <ins>Linux - X86_64</ins>
 ```
-wget https://artifacts.elastic.co/downloads/beats/filebeat/filebeat-8.19.15-amd64.deb
-sudo apt install ./filebeat-8.19.15-amd64.deb
+wget https://artifacts.elastic.co/downloads/beats/filebeat/filebeat-8.19.26-amd64.deb
+sudo apt install ./filebeat-8.19.26-amd64.deb
 sudo apt-mark hold filebeat
 ```
 <ins>PI - aarch64</ins>
 ```
-wget https://artifacts.elastic.co/downloads/beats/filebeat/filebeat-8.19.15-arm64.deb
-sudo apt install ./filebeat-8.19.15-arm64.deb
+wget https://artifacts.elastic.co/downloads/beats/filebeat/filebeat-8.19.26-arm64.deb
+sudo apt install ./filebeat-8.19.26-arm64.deb
 sudo apt-mark hold filebeat
 ```
 In order to update filebeat, when the time comes, you will need to remove the hold. Check if there is a hold on filebeat first before removing it<br>
