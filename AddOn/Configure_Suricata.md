@@ -104,3 +104,20 @@ If this step wasn't already done, follow the steps listed in [DShield-SIEM](http
 Follow the steps listed in [DShield-Sensor](https://github.com/bruneaug/DShield-Sensor/tree/main) and to copy the suricata log rotate file to /etc/logrotate.d<br>
 ```
 sudo cp DShield-Sensor/Suricata/suricata /etc/logrotate.d
+
+### Adding Custom Ruleset
+This is how to add custom ruleset to Suricata:
+```
+suricata-update  add-source
+```
+Ruleset location:
+```
+https://raw.githubusercontent.com/olizimmermann/decoyra-threatfeed/refs/heads/main/rules/decoyra.rules
+```
+Results: 23/12/2026 -- 18:41:46 - <Info> -- Creating directory /var/lib/suricata/update/sources<br>
+Next, run the update:
+```
+sudo suricata-update
+sudo systemctl restart suricata
+```
+
