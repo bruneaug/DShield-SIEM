@@ -106,7 +106,7 @@ Follow the steps listed in [DShield-Sensor](https://github.com/bruneaug/DShield-
 sudo cp DShield-Sensor/Suricata/suricata /etc/logrotate.d
 ```
 ### Adding Custom Ruleset
-This is how to add custom ruleset to Suricata:
+This is how to add custom ruleset to Suricata. This is a list by [Decoyra](https://github.com/olizimmermann/decoyra-threatfeed/blob/main/rules/decoyra.rules):
 ```
 suricata-update  add-source
 ```
