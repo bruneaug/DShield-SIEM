@@ -67,9 +67,10 @@ This is the default log location for Suricata. If using DShield SIEM, those woul
 cd /var/log/suricata
 ```
 # Tuning the Sensor Rules
-Disable Signatures
-
-sudo vi /etc/suricata/ disable.conf
+Disable Signatures:
+```
+sudo vi /etc/suricata/disable.conf
+```
 <pre>
 # Disable a specific signature by its SID
 # SURICATA Ethertype unknown
