@@ -129,7 +129,6 @@ After the new key has been created, edit this file to update your "API key", sav
 ````
 sudo vi /etc/dshield.ini
 ````
-
 ## Extend Log Storage Past 8 Days
 To keep logs longer than 7 days, you need to edit:<br>
 $ sudo vi /etc/cron.d/dshield<br>
@@ -289,7 +288,6 @@ sudo vi /etc/network/iptables
 Change all the location the previous home IP address (XX.XX.13.214) is located in the firewall script like this example in bold<br>
 [Cloud IPTables](https://github.com/bruneaug/DShield-SIEM/blob/main/Troubleshooting/cloud_iptables.md)
 
-
 ### MISSING: firewall rules
 You may need to manually add the firewall storage file if it doesn't exists<br>
 ```
@@ -329,6 +327,17 @@ sudo apt-get update
 sudo apt-get upgrade
 sudo reboot
 ````
+## Output to ISC DShield
+Confirm this is the setup your cowrie.cfg is currently configure with in **[output_dshield]** :<br>
+<pre>
+[output_dshield]
+enabled = true
+userid = 948544741
+auth_key = 8505101073e46951b7291b29f98961d3
+batch_size = 100
+debug = false
+</pre>
+
 ## Sensor Log Backup
 You are encourage to setup some kind of backup for your logs since the sensor is setup by defaul to keep the cowrie logs for 8 days and the iptables only daily.<br>
 These scripts can be used to backup you logs nightly<br>
