@@ -112,6 +112,7 @@ Unmerged paths:
         added by us:     scripts/dshield_sensor_8.19.7.ndjson
 
 guy@ubuntu:~/DShield-SIEM$ git add scripts/dshield_sensor_8.19.7.ndjson
+guy@ubuntu:~/DShield-SIEM$ git rm  AddOnScripts/get_researchers.sh
 </pre>
 
 If you get any errors after restarting the docker, rerun the following commands after stopping the docker<br>
