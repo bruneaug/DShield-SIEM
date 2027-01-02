@@ -102,6 +102,7 @@ Verify if the time zone is currently set to UTC<br>
 ```
 date
 ```
+Verify the output is UTC<br>
 <pre>
 guy@ubuntu:~$ date
 Sat Jan  2 05:56:28 PM UTC 2027
