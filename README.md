@@ -97,6 +97,21 @@ sudo iptables -nL
 ````
 ![image](https://github.com/user-attachments/assets/e6d260bd-021f-4dc0-9c27-86878f84d637)
 
+## Set Time Zone to UTC
+Verify if the time zone is currently set to UTC<br>
+```
+date
+```
+<pre>
+guy@ubuntu:~$ date
+Sat Jan  2 05:56:28 PM UTC 2027
+</pre>
+If not set to UTC, execute the following command:<br>
+```
+sudo timedatectl set-timezone UTC
+```
+Verify the time zone has been updated as per **date** command<br>
+
 # Configure and install DShield ELK
 Using user ($) account, run the following commands:<br>
 ````
